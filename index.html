@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>相簿滑滑 支援 | PhotoSwipe Support</title>
+<style>
+:root{--mint:#4fbf9a;--ink:#1d2b26;--muted:#5d6b66;--bg:#f4fbf8;--card:#fff;--line:#dcebe5}
+@media (prefers-color-scheme:dark){:root{--ink:#e8f2ee;--muted:#a3b3ad;--bg:#111816;--card:#18211e;--line:#2a3833}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+header{max-width:760px;margin:0 auto;padding:28px 20px 0;display:flex;align-items:center;gap:12px}
+header img{width:44px;height:44px;border-radius:10px}header a.brand{font-weight:800;font-size:1.3rem;color:var(--ink);text-decoration:none}
+nav{max-width:760px;margin:12px auto 0;padding:0 20px;display:flex;gap:16px;flex-wrap:wrap;font-size:.95rem}
+nav a{color:var(--mint);text-decoration:none;font-weight:600}
+main{max-width:760px;margin:20px auto 48px;padding:0 20px}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:20px}
+h1{font-size:1.6rem;margin:.2em 0 .1em}h2{font-size:1.15rem;margin:1.4em 0 .4em}p,li{color:var(--ink)}.muted{color:var(--muted);font-size:.9rem}
+a{color:var(--mint)}.lang{display:flex;gap:8px;margin:4px 0 12px}.lang button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 14px;cursor:pointer;font:inherit;font-size:.9rem}
+.lang button.on{background:var(--mint);color:#fff;border-color:var(--mint)}[lang="en"]{display:none}body.en [lang="en"]{display:block}body.en [lang="zh-Hant"]{display:none}
+footer{max-width:760px;margin:0 auto 40px;padding:0 20px;color:var(--muted);font-size:.85rem}
+</style>
+<script>
+function setLang(l){document.body.classList.toggle('en',l==='en');document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('lang',l)}catch(e){}}
+document.addEventListener('DOMContentLoaded',()=>{let l='zh';try{l=localStorage.getItem('lang')||(navigator.language.startsWith('zh')?'zh':'en')}catch(e){}setLang(l)});
+</script>
+</head><body>
+<header><img src="icon.png" alt=""><a class="brand" href="./">相簿滑滑 PhotoSwipe</a></header>
+<nav><a href="./">支援 Support</a><a href="privacy.html">隱私權政策 Privacy</a><a href="terms.html">使用條款 Terms</a></nav>
+<main><div class="lang"><button data-l="zh" onclick="setLang('zh')">中文</button><button data-l="en" onclick="setLang('en')">English</button></div>
+
+<section class="card" lang="zh-Hant">
+<h1>相簿滑滑 支援</h1>
+<p>相簿滑滑用左右滑的方式整理 iPhone 相簿，也能把重要的照片放進加密的私密相簿。所有分析都在你的手機上完成，照片不會上傳。</p>
+<h2>聯絡我們</h2>
+<p>問題、建議或錯誤回報，請寫信到 <a href="mailto:photoswipe.help@gmail.com">photoswipe.help@gmail.com</a>。附上 iPhone 型號、iOS 版本和 App 版本（App 內「設定 › 關於」）會更快找到問題。</p>
+<h2>常見問題</h2>
+<p><b>滑掉的照片會馬上刪除嗎？</b><br>不會。左滑只是放進 App 的「待刪除」，你確認刪除後，iPhone 會再請你確認一次；刪掉的照片還會在「照片」App 的「最近刪除」保留 30 天。</p>
+<p><b>私密相簿的密碼忘記了怎麼辦？</b><br>私密相簿用你的密碼加密，我們沒有任何備份或後門，忘記密碼就無法打開。如果有開 Face ID，可以用 Face ID 進入主要空間後更改密碼。</p>
+<p><b>換手機或刪除 App 前要注意什麼？</b><br>私密相簿只存在這支手機上，不會被 iCloud 或電腦備份。換手機或刪除 App 前，請先把照片「存回照片 App」，否則會永久消失。</p>
+<p><b>怎麼恢復購買？</b><br>在付費頁按「回復購買」，用同一個 Apple 帳號就能恢復訂閱。</p>
+<p><b>怎麼取消訂閱？</b><br>到 iPhone「設定 › 你的名字 › 訂閱」，選「相簿滑滑」取消。取消後仍可使用到這期結束；到期後私密相簿裡的照片照樣能打開、瀏覽和存回照片 App。</p>
+</section>
+<section class="card" lang="en">
+<h1>PhotoSwipe Support</h1>
+<p>PhotoSwipe helps you clean up your iPhone photo library by swiping, and keeps important photos in an encrypted private album. All analysis happens on your device; your photos are never uploaded.</p>
+<h2>Contact</h2>
+<p>For questions, suggestions or bug reports, email <a href="mailto:photoswipe.help@gmail.com">photoswipe.help@gmail.com</a>. Including your iPhone model, iOS version and app version (Settings › About in the app) helps us find the problem faster.</p>
+<h2>FAQ</h2>
+<p><b>Are swiped photos deleted right away?</b><br>No. Swiping left only moves a photo to the app's "To Delete" list. When you confirm, iOS asks you once more, and deleted photos stay in the Photos app's "Recently Deleted" for 30 days.</p>
+<p><b>I forgot my private album passcode.</b><br>The private album is encrypted with your passcode. There is no backup or back door, so it cannot be opened without the passcode. If Face ID is on, you can enter the main space with Face ID and change the passcode.</p>
+<p><b>Before changing phones or deleting the app</b><br>The private album exists only on this iPhone and is not included in iCloud or computer backups. Save its photos back to the Photos app first, or they will be lost permanently.</p>
+<p><b>Restore purchases</b><br>Tap "Restore Purchases" on the subscription screen while signed in with the same Apple Account.</p>
+<p><b>Cancel a subscription</b><br>Go to iPhone Settings › your name › Subscriptions › PhotoSwipe. You keep access until the end of the current period. After it ends, you can still open, view and save the photos in your private album.</p>
+</section>
+</main>
+<footer>© 2026 YU CHENG LIU ・ photoswipe.help@gmail.com</footer></body></html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隱私權政策 | PhotoSwipe Privacy Policy</title>
+<style>
+:root{--mint:#4fbf9a;--ink:#1d2b26;--muted:#5d6b66;--bg:#f4fbf8;--card:#fff;--line:#dcebe5}
+@media (prefers-color-scheme:dark){:root{--ink:#e8f2ee;--muted:#a3b3ad;--bg:#111816;--card:#18211e;--line:#2a3833}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+header{max-width:760px;margin:0 auto;padding:28px 20px 0;display:flex;align-items:center;gap:12px}
+header img{width:44px;height:44px;border-radius:10px}header a.brand{font-weight:800;font-size:1.3rem;color:var(--ink);text-decoration:none}
+nav{max-width:760px;margin:12px auto 0;padding:0 20px;display:flex;gap:16px;flex-wrap:wrap;font-size:.95rem}
+nav a{color:var(--mint);text-decoration:none;font-weight:600}
+main{max-width:760px;margin:20px auto 48px;padding:0 20px}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:20px}
+h1{font-size:1.6rem;margin:.2em 0 .1em}h2{font-size:1.15rem;margin:1.4em 0 .4em}p,li{color:var(--ink)}.muted{color:var(--muted);font-size:.9rem}
+a{color:var(--mint)}.lang{display:flex;gap:8px;margin:4px 0 12px}.lang button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 14px;cursor:pointer;font:inherit;font-size:.9rem}
+.lang button.on{background:var(--mint);color:#fff;border-color:var(--mint)}[lang="en"]{display:none}body.en [lang="en"]{display:block}body.en [lang="zh-Hant"]{display:none}
+footer{max-width:760px;margin:0 auto 40px;padding:0 20px;color:var(--muted);font-size:.85rem}
+</style>
+<script>
+function setLang(l){document.body.classList.toggle('en',l==='en');document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('lang',l)}catch(e){}}
+document.addEventListener('DOMContentLoaded',()=>{let l='zh';try{l=localStorage.getItem('lang')||(navigator.language.startsWith('zh')?'zh':'en')}catch(e){}setLang(l)});
+</script>
+</head><body>
+<header><img src="icon.png" alt=""><a class="brand" href="./">相簿滑滑 PhotoSwipe</a></header>
+<nav><a href="./">支援 Support</a><a href="privacy.html">隱私權政策 Privacy</a><a href="terms.html">使用條款 Terms</a></nav>
+<main><div class="lang"><button data-l="zh" onclick="setLang('zh')">中文</button><button data-l="en" onclick="setLang('en')">English</button></div>
+
+<section class="card" lang="zh-Hant">
+<h1>隱私權政策</h1>
+<p class="muted">生效日期：2026 年 12 月 6 日</p>
+<p>相簿滑滑（以下稱「本 App」）的設計原則是：<b>你的照片和資料只留在你的手機上</b>。本 App 不需要帳號，沒有自己的伺服器，不放廣告，也沒有使用任何分析或追蹤工具。</p>
+<h2>我們收集的資料</h2>
+<p>我們不收集、不儲存、也不分享任何你的個人資料。本 App 不會把照片、影片、分析結果或使用紀錄傳到我們或任何第三方。</p>
+<h2>照片與影片</h2>
+<ul>
+<li>本 App 需要「照片」權限，才能在手機上分析和整理你的相簿（例如找出重複、相似、模糊的照片）。分析全部在手機上完成。</li>
+<li>刪除照片時，iPhone 會跳出系統確認；刪掉的照片會先進入「照片」App 的「最近刪除」。</li>
+<li>如果你的照片存在 iCloud，下載原圖由 Apple 的「照片」服務處理，本 App 不會接觸你的 iCloud 帳號。</li>
+</ul>
+<h2>私密相簿</h2>
+<ul>
+<li>放進私密相簿的照片和影片會用你的密碼加密，存在本 App 在手機上的資料夾，不會上傳，也不會被 iCloud 或電腦備份。</li>
+<li>我們無法看到、取回或解密你的私密相簿。刪除本 App 時，私密相簿會一併刪除且無法救回。</li>
+</ul>
+<h2>相機</h2>
+<p>只有在你自己開啟「入侵者拍照」時，本 App 才會使用前鏡頭：有人連續輸入錯誤的私密相簿密碼時拍下輸入的人。照片加密存在手機上，不會上傳，也不會記錄位置。</p>
+<h2>Face ID／Touch ID</h2>
+<p>生物辨識由 iOS 處理，本 App 只會收到「成功或失敗」，拿不到你的臉部或指紋資料。</p>
+<h2>購買與訂閱</h2>
+<p>訂閱和付款由 Apple 處理。本 App 只會向 Apple 確認你的訂閱狀態，不會取得你的付款資訊、姓名或 Apple 帳號。</p>
+<h2>兒童</h2>
+<p>本 App 不會收集任何人的個人資料，包括兒童。</p>
+<h2>政策變更</h2>
+<p>如果這份政策有變動，我們會更新本頁和上方的生效日期。</p>
+<h2>聯絡我們</h2>
+<p><a href="mailto:photoswipe.help@gmail.com">photoswipe.help@gmail.com</a></p>
+</section>
+<section class="card" lang="en">
+<h1>Privacy Policy</h1>
+<p class="muted">Effective date: December 6, 2026</p>
+<p>PhotoSwipe ("the app") is built on one principle: <b>your photos and data stay on your iPhone</b>. The app requires no account, has no servers of its own, shows no ads and uses no analytics or tracking tools.</p>
+<h2>Data we collect</h2>
+<p>We do not collect, store or share any of your personal data. The app never sends photos, videos, analysis results or usage records to us or to any third party.</p>
+<h2>Photos and videos</h2>
+<ul>
+<li>The app needs access to Photos to analyze and organize your library on your device (for example, finding duplicate, similar or blurry photos). All analysis happens on your iPhone.</li>
+<li>When photos are deleted, iOS shows its own confirmation, and deleted photos first go to "Recently Deleted" in the Photos app.</li>
+<li>If your photos are stored in iCloud, downloading originals is handled by Apple's Photos service. The app never accesses your iCloud account.</li>
+</ul>
+<h2>Private album</h2>
+<ul>
+<li>Photos and videos in the private album are encrypted with your passcode and stored in the app's folder on your iPhone. They are never uploaded and are not included in iCloud or computer backups.</li>
+<li>We cannot see, recover or decrypt your private album. Deleting the app permanently deletes the private album.</li>
+</ul>
+<h2>Camera</h2>
+<p>The app uses the front camera only if you turn on "Intruder Photo": when someone enters a wrong private album passcode several times in a row, it takes a photo of the person entering it. The photo is encrypted on your iPhone, never uploaded, and no location is recorded.</p>
+<h2>Face ID / Touch ID</h2>
+<p>Biometric authentication is handled by iOS. The app only learns whether it succeeded and never receives your face or fingerprint data.</p>
+<h2>Purchases and subscriptions</h2>
+<p>Subscriptions and payments are handled by Apple. The app only checks your subscription status with Apple and never receives your payment details, name or Apple Account.</p>
+<h2>Children</h2>
+<p>The app does not collect personal data from anyone, including children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and the effective date above.</p>
+<h2>Contact</h2>
+<p><a href="mailto:photoswipe.help@gmail.com">photoswipe.help@gmail.com</a></p>
+</section>
+</main>
+<footer>© 2026 YU CHENG LIU ・ photoswipe.help@gmail.com</footer></body></html>
